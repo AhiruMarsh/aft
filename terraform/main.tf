@@ -1,7 +1,7 @@
 # https://github.com/aws-ia/terraform-aws-control_tower_account_factory/blob/main/README.md
 module "aft" {
   source  = "aws-ia/control_tower_account_factory/aws"
-  version = "1.24.0"
+  version = "1.25.0"
 
   ct_management_account_id  = var.ct_management_account_id
   log_archive_account_id    = var.log_archive_account_id
